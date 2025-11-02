@@ -1,2 +1,2 @@
-# Retail-Sales-Performance-Analysis
+# Retail-Sales-Performance-Analysis-using-MySQL
 This SQL project provides a detailed analysis of retail sales, customers, and store performance. Key insights include total revenue, total orders, top products and customers, regional and city-wise sales trends, profitability by category, high-value orders, and customer retention patterns. The queries help identify sales trends, top-performing products and regions, and opportunities to improve business operations.
